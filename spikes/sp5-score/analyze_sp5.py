@@ -319,7 +319,10 @@ def analyze() -> dict:
     edge_hidden = track1["edge_certainty_by_label"]["hidden"]["mean"]
     edge_visible = track1["edge_certainty_by_label"]["visible"]["mean"]
     if edge_hidden is None or edge_visible is None:
-        edge_sentence = "INFERENCE: edge certainty could not be compared because a label has no value."
+        edge_sentence = (
+            "INFERENCE: every fully hidden frame has an empty binarized mask, so the edge band is empty and edge certainty is null there. "
+            "It cannot be compared with the visible frames on this clip. Whether it stays in roadmap 7.2 is not decided here."
+        )
     elif abs(edge_hidden - edge_visible) >= 0.05:
         edge_sentence = (
             f"INFERENCE: edge certainty moves at the occlusion on this clip "
@@ -352,6 +355,11 @@ def analyze() -> dict:
         "seconds_per_frame_mean_after_first": run_log["seconds_per_frame_mean_after_first"],
         "gates": gates,
         "edge_certainty": edge_sentence,
+        "fallback_note": (
+            "area_change AUC uses only frames where the previous mask was non-empty, so on this clip it is the two frames that go from a mask to empty. "
+            "iou_prev of two empty masks is defined as 1, and the hidden frames are empty after the first one, so a high IoU there is the empty-mask case. "
+            "These are measurements, not a decision to keep or drop a signal."
+        ),
         "tracks": {"1": track1, "2": track2},
         "reader_changes_nothing": nothing,
         "t3": "not started. This hand-off is S5-SYN only.",

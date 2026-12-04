@@ -1,0 +1,10 @@
+{
+  "clip": "S5-SYN",
+  "differing_pixels": 0,
+  "png_differing_pixels": 0,
+  "max_logit_difference": 0.0,
+  "frames_compared": 240,
+  "tracks_compared": 2,
+  "score_reader_imported": false,
+  "note": "differing_pixels is the binarized logit mismatch against the saved logits. png_differing_pixels is the same comparison against the saved mask PNGs. The twin process does not import score_reader."
+}

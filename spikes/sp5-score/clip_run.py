@@ -299,7 +299,7 @@ def run(use_reader: bool) -> None:
             "frames_compared": frames_seen,
             "tracks_compared": 2,
             "score_reader_imported": "score_reader" in sys.modules,
-            "note": "differing_pixels counts binarized logit mismatches against the saved logits and against the saved mask PNGs. The twin process does not import score_reader.",
+            "note": "differing_pixels is the binarized logit mismatch against the saved logits. png_differing_pixels is the same comparison against the saved mask PNGs. The twin process does not import score_reader.",
         }
         (OUT / "reader_changes_nothing.json").write_text(json.dumps(report, indent=2) + "\n")
         print(

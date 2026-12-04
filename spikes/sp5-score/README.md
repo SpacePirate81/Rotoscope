@@ -31,6 +31,18 @@ From this folder, with the virtualenv already installed and the checkpoint alrea
 
 Outputs land in `out/S5-SYN/` as the packet asks. The repo gitignore ignores a directory named `out`, so the proof files are copied to `results/` as well.
 
+## This run
+
+Code commit `8cfa6fe`. Stamp `SP5_8cfa6fe_2026-12-04T21:06:13Z`.
+
+S5-SYN gates that this run can answer: read every frame PASS, reader changes nothing PASS (0 differing pixels, max logit difference 0), AUC 1.0000 against the PROPOSED 0.95, both hides cross 0 on the first hidden frame and come back on the first partial frame (lags 0 and -5, then 0 and -4) against the PROPOSED 3 frames, control track stays above 0. Wil's T3 check was not run.
+
+Mean time on this CPU is 2.36 seconds per frame. The box reports `Intel(R) Xeon(R) Processor`, 4 cores, x86_64. Python 3.12.3, PyTorch 2.15.0+cpu, NumPy 2.5.4, Pillow 13.0.0.
+
+INFERENCE: every fully hidden frame has an empty mask, so edge certainty is null there and was not compared. area_change separates the two frames that collapse to empty (AUC 1 on those frames only). iou_prev of two empty masks is 1, so the hidden interval looks high-IoU after the first empty frame (AUC 0.17). That is the measurement, not a decision.
+
+The plot and the contact sheet are `results/plot_S5-SYN.png` and `results/contact_S5-SYN.png`. They are also handed over as files. They are not on a page.
+
 ## Open, not settled here
 
 D8 (real versus synthetic footage) is open. Wil decides. This clip is synthetic. Stored versus upright pixel space is open. Wil decides. This clip is generated upright, so that question does not come up for these frames. Whether the two modules stay is open. Wil decides.
