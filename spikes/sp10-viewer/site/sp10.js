@@ -278,8 +278,13 @@ function currentClip() {
   return manifest.clips[clipEl.value];
 }
 
+function mediaPath(entry) {
+  if (entry && typeof entry === "object" && entry.name) return entry.name;
+  return entry;
+}
+
 function mediaUrl(path) {
-  return path + "?stamp=" + encodeURIComponent(stamp);
+  return mediaPath(path) + "?stamp=" + encodeURIComponent(stamp);
 }
 
 function waitFor(target, eventName, timeoutMs, sentence) {

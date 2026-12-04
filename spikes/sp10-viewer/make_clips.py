@@ -922,8 +922,10 @@ def main() -> None:
             "source_rotation": probed["rotation"],
             "files": {
                 "source": file_record(source, SITE),
-                "proxy_a": file_record(proxy_a, SITE),
-                "proxy_b": file_record(proxy_b, SITE),
+                "proxy_a": f"media/proxy_a/{clip_id}.mp4",
+                "proxy_b": f"media/proxy_b/{clip_id}.mp4",
+                "proxy_a_bytes": proxy_a.stat().st_size,
+                "proxy_b_bytes": proxy_b.stat().st_size,
                 "frames_dir": f"media/frames/{clip_id}",
                 "masks_dir": f"media/masks/{clip_id}",
                 "frames_bytes": dir_bytes(frame_dir),
