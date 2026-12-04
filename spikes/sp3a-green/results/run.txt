@@ -1,0 +1,329 @@
+SP3a run started. code commit 6a4f23c 6a4f23cc743a25aa2cff3c3adf5f024927d144e9
+first commit on this branch 307dd6d 307dd6dfe3ef15d6b6cc1dab7855b0b2c77c3f67 Add the Phase 0 AGENTS.md bootstrap and Grok Build checklist.
+stamp time 2026-12-04T20:46:26Z
+git status at start:
+?? spikes/sp3a-green/results/
+No network calls are made by this run.
+V1 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_smoke /workspace/spikes/sp3a-green/work/smoke/V1.mp4
+V1 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V1.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V1/%05d.png
+V1: 4 frames PASS
+V1F encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_feather/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_smoke /workspace/spikes/sp3a-green/work/smoke/V1F.mp4
+V1F decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V1F.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V1F/%05d.png
+V1F: 4 frames PASS
+V2 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 12 -an -metadata comment=SP3a_smoke /workspace/spikes/sp3a-green/work/smoke/V2.mp4
+V2 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V2.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V2/%05d.png
+V2: 4 frames PASS
+V3 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_smoke -x264-params aq-mode=0:deblock=-2,-2 /workspace/spikes/sp3a-green/work/smoke/V3.mp4
+V3 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V3.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V3/%05d.png
+V3: 4 frames PASS
+V4 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv444p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_smoke -profile:v high444 /workspace/spikes/sp3a-green/work/smoke/V4.mp4
+V4 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V4.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V4/%05d.png
+V4: 4 frames PASS
+V5 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/smoke/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=pc,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range pc -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_smoke /workspace/spikes/sp3a-green/work/smoke/V5.mp4
+V5 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V5.mp4 -vf scale=in_color_matrix=bt709:in_range=pc,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/smoke/decoded/V5/%05d.png
+V5: 4 frames PASS
+smoke yuv: ffmpeg -y -i /workspace/spikes/sp3a-green/work/smoke/V1.mp4 -vf select=eq(n\,1) -frames:v 1 -f rawvideo -pix_fmt yuv420p /workspace/spikes/sp3a-green/work/smoke/one.yuv
+V5 note: this ffmpeg tags full-range 4:2:0 as yuvj420p with color_range pc. The packet's pix_fmt name is yuv420p. The samples are full range. This is what the encoder wrote.
+smoke encode: PASS (6 variants, 4 frames each)
+source frame 0 written, feather fractional pixels 46996
+source frame 10 written, feather fractional pixels 46996
+source frame 20 written, feather fractional pixels 46996
+source frame 30 written, feather fractional pixels 46996
+source frame 40 written, feather fractional pixels 46996
+source frame 50 written, feather fractional pixels 46996
+source frame 60 written, feather fractional pixels 46996
+source frame 70 written, feather fractional pixels 46996
+source frame 80 written, feather fractional pixels 46996
+source frame 89 written, feather fractional pixels 46996
+source frames: 90. feather fractional pixels min 46996 max 46996
+frame 0 hard: PASS
+frame 0 feather: PASS
+frame 1 hard: PASS
+frame 1 feather: PASS
+frame 2 hard: PASS
+frame 2 feather: PASS
+frame 3 hard: PASS
+frame 3 feather: PASS
+frame 4 hard: PASS
+frame 4 feather: PASS
+frame 5 hard: PASS
+frame 5 feather: PASS
+frame 6 hard: PASS
+frame 6 feather: PASS
+frame 7 hard: PASS
+frame 7 feather: PASS
+frame 8 hard: PASS
+frame 8 feather: PASS
+frame 9 hard: PASS
+frame 9 feather: PASS
+frame 10 hard: PASS
+frame 10 feather: PASS
+frame 11 hard: PASS
+frame 11 feather: PASS
+frame 12 hard: PASS
+frame 12 feather: PASS
+frame 13 hard: PASS
+frame 13 feather: PASS
+frame 14 hard: PASS
+frame 14 feather: PASS
+frame 15 hard: PASS
+frame 15 feather: PASS
+frame 16 hard: PASS
+frame 16 feather: PASS
+frame 17 hard: PASS
+frame 17 feather: PASS
+frame 18 hard: PASS
+frame 18 feather: PASS
+frame 19 hard: PASS
+frame 19 feather: PASS
+frame 20 hard: PASS
+frame 20 feather: PASS
+frame 21 hard: PASS
+frame 21 feather: PASS
+frame 22 hard: PASS
+frame 22 feather: PASS
+frame 23 hard: PASS
+frame 23 feather: PASS
+frame 24 hard: PASS
+frame 24 feather: PASS
+frame 25 hard: PASS
+frame 25 feather: PASS
+frame 26 hard: PASS
+frame 26 feather: PASS
+frame 27 hard: PASS
+frame 27 feather: PASS
+frame 28 hard: PASS
+frame 28 feather: PASS
+frame 29 hard: PASS
+frame 29 feather: PASS
+frame 30 hard: PASS
+frame 30 feather: PASS
+frame 31 hard: PASS
+frame 31 feather: PASS
+frame 32 hard: PASS
+frame 32 feather: PASS
+frame 33 hard: PASS
+frame 33 feather: PASS
+frame 34 hard: PASS
+frame 34 feather: PASS
+frame 35 hard: PASS
+frame 35 feather: PASS
+frame 36 hard: PASS
+frame 36 feather: PASS
+frame 37 hard: PASS
+frame 37 feather: PASS
+frame 38 hard: PASS
+frame 38 feather: PASS
+frame 39 hard: PASS
+frame 39 feather: PASS
+frame 40 hard: PASS
+frame 40 feather: PASS
+frame 41 hard: PASS
+frame 41 feather: PASS
+frame 42 hard: PASS
+frame 42 feather: PASS
+frame 43 hard: PASS
+frame 43 feather: PASS
+frame 44 hard: PASS
+frame 44 feather: PASS
+frame 45 hard: PASS
+frame 45 feather: PASS
+frame 46 hard: PASS
+frame 46 feather: PASS
+frame 47 hard: PASS
+frame 47 feather: PASS
+frame 48 hard: PASS
+frame 48 feather: PASS
+frame 49 hard: PASS
+frame 49 feather: PASS
+frame 50 hard: PASS
+frame 50 feather: PASS
+frame 51 hard: PASS
+frame 51 feather: PASS
+frame 52 hard: PASS
+frame 52 feather: PASS
+frame 53 hard: PASS
+frame 53 feather: PASS
+frame 54 hard: PASS
+frame 54 feather: PASS
+frame 55 hard: PASS
+frame 55 feather: PASS
+frame 56 hard: PASS
+frame 56 feather: PASS
+frame 57 hard: PASS
+frame 57 feather: PASS
+frame 58 hard: PASS
+frame 58 feather: PASS
+frame 59 hard: PASS
+frame 59 feather: PASS
+frame 60 hard: PASS
+frame 60 feather: PASS
+frame 61 hard: PASS
+frame 61 feather: PASS
+frame 62 hard: PASS
+frame 62 feather: PASS
+frame 63 hard: PASS
+frame 63 feather: PASS
+frame 64 hard: PASS
+frame 64 feather: PASS
+frame 65 hard: PASS
+frame 65 feather: PASS
+frame 66 hard: PASS
+frame 66 feather: PASS
+frame 67 hard: PASS
+frame 67 feather: PASS
+frame 68 hard: PASS
+frame 68 feather: PASS
+frame 69 hard: PASS
+frame 69 feather: PASS
+frame 70 hard: PASS
+frame 70 feather: PASS
+frame 71 hard: PASS
+frame 71 feather: PASS
+frame 72 hard: PASS
+frame 72 feather: PASS
+frame 73 hard: PASS
+frame 73 feather: PASS
+frame 74 hard: PASS
+frame 74 feather: PASS
+frame 75 hard: PASS
+frame 75 feather: PASS
+frame 76 hard: PASS
+frame 76 feather: PASS
+frame 77 hard: PASS
+frame 77 feather: PASS
+frame 78 hard: PASS
+frame 78 feather: PASS
+frame 79 hard: PASS
+frame 79 feather: PASS
+frame 80 hard: PASS
+frame 80 feather: PASS
+frame 81 hard: PASS
+frame 81 feather: PASS
+frame 82 hard: PASS
+frame 82 feather: PASS
+frame 83 hard: PASS
+frame 83 feather: PASS
+frame 84 hard: PASS
+frame 84 feather: PASS
+frame 85 hard: PASS
+frame 85 feather: PASS
+frame 86 hard: PASS
+frame 86 feather: PASS
+frame 87 hard: PASS
+frame 87 feather: PASS
+frame 88 hard: PASS
+frame 88 feather: PASS
+frame 89 hard: PASS
+frame 89 feather: PASS
+pixel-equality summary: PASS (180 frame-checks, 0 failed frames)
+V1 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/work/mp4/V1.mp4
+V1 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V1.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V1/%05d.png
+V1: 90 frames PASS
+V1F encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_feather/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/work/mp4/V1F.mp4
+V1F decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V1F.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V1F/%05d.png
+V1F: 90 frames PASS
+V2 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 12 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/work/mp4/V2.mp4
+V2 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V2.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V2/%05d.png
+V2: 90 frames PASS
+V3 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z -x264-params aq-mode=0:deblock=-2,-2 /workspace/spikes/sp3a-green/work/mp4/V3.mp4
+V3 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V3.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V3/%05d.png
+V3: 90 frames PASS
+V4 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv444p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z -profile:v high444 /workspace/spikes/sp3a-green/work/mp4/V4.mp4
+V4 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V4.mp4 -vf scale=in_color_matrix=bt709:in_range=tv,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V4/%05d.png
+V4: 90 frames PASS
+V5 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/composite_hard/%05d.png -vf scale=out_color_matrix=bt709:out_range=pc,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range pc -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/work/mp4/V5.mp4
+V5 decode: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/V5.mp4 -vf scale=in_color_matrix=bt709:in_range=pc,format=rgb24 -start_number 0 /workspace/spikes/sp3a-green/work/decoded/V5/%05d.png
+V5: 90 frames PASS
+decoded frame counts: V1=90, V1F=90, V2=90, V3=90, V4=90, V5=90
+measured frame 0
+measured frame 10
+measured frame 20
+measured frame 30
+measured frame 40
+measured frame 50
+measured frame 60
+measured frame 70
+measured frame 80
+measured frame 89
+# SP3a headline numbers
+
+| variant | bg mean | white d1 mean | white d1 p95 | white d2 mean | white d2 p95 | red d1 mean | red d1 p95 | red d2 mean | red d2 p95 | near-green d1 mean | near-green d1 p95 | near-green d2 mean | near-green d2 p95 | interior PSNR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| V1 | 1.003 | 49.866 | 107.500 | 3.807 | 15.500 | 69.916 | 149.000 | 5.254 | 22.500 | 36.441 | 79.500 | 2.372 | 9.500 | 44.699 |
+| V1F | 1.003 | 89.808 | 123.000 | 50.439 | 73.000 | 128.504 | 182.500 | 67.723 | 95.500 | 48.051 | 65.500 | 29.668 | 41.000 | 44.696 |
+| V2 | 1.003 | 50.049 | 107.000 | 3.241 | 15.500 | 70.334 | 149.000 | 4.613 | 22.500 | 36.550 | 79.500 | 1.589 | 9.500 | 44.704 |
+| V3 | 1.001 | 50.306 | 108.500 | 3.578 | 15.500 | 70.497 | 149.000 | 4.984 | 22.500 | 36.896 | 79.500 | 2.470 | 9.500 | 44.686 |
+| V4 | 1.000 | -0.357 | -0.500 | -0.500 | -0.500 | -0.384 | -0.500 | -0.426 | -0.500 | -1.330 | -1.000 | -1.132 | -1.000 | 52.042 |
+| V5 | 1.001 | 49.867 | 107.500 | 3.490 | 17.000 | 70.761 | 152.000 | 5.933 | 22.000 | 37.303 | 79.500 | 3.282 | 11.000 | 47.421 |
+
+Distances are Euclidean RGB from (0, 255, 0). Rim figures are signed delta G_excess. PSNR is dB.
+
+INFERENCE (not a decision; Grok² and Wil accept or change this):
+
+How the number was chosen:
+- V4 (yuv444p, High 4:4:4) is measured only. PowerDirector support is UNCONFIRMED.
+- V5 (yuv420p, full range) is reported separately because player support may vary.
+- Among V1, V2, and V3 (yuv420p, tv range, preset medium), the score is the worst
+  95th percentile of delta G_excess at d_in = 1 among white, red, and near-green.
+  Lower is better. Interior PSNR breaks a tie.
+- Proposed default encode: V2.
+
+Scores (worst d_in=1 p95 of white, red, near-green; background mean distance; interior PSNR):
+- V1: worst d_in=1 p95 149.000, worst d_in=2 p95 22.500, background mean 1.003, interior PSNR 44.69863557861796
+- V1F: worst d_in=1 p95 182.500, worst d_in=2 p95 95.500, background mean 1.003, interior PSNR 44.69649249840994
+- V2: worst d_in=1 p95 149.000, worst d_in=2 p95 22.500, background mean 1.003, interior PSNR 44.70403684644631
+- V3: worst d_in=1 p95 149.000, worst d_in=2 p95 22.500, background mean 1.001, interior PSNR 44.685661685676685
+- V4: worst d_in=1 p95 -0.500, worst d_in=2 p95 -0.500, background mean 1.000, interior PSNR 52.041623624200255
+- V5: worst d_in=1 p95 152.000, worst d_in=2 p95 22.000, background mean 1.001, interior PSNR 47.420877483451875
+
+Proposed MP4 closeness tolerance, from V2 on this synthetic clip only:
+- Background (d_out >= 8): mean Euclidean distance from (0, 255, 0) <= 1.50.
+- Interior (d_in >= 8): PSNR >= 43.70 dB (1 dB under the measured V2 figure).
+- Rim, d_in = 1, each of white, red, and near-green: delta G_excess 95th percentile <= 151.00.
+These bars are the measured synthetic figures plus a small pad. Real footage may differ.
+Whether a 1 px edge shrink is warranted waits on Wil's PowerDirector check of the d_in = 1 band.
+That choice is open. Wil decides after he sees the keyed clips. Edge shrink would change only the matte.
+
+V1F's rim numbers include the feather blend as well as the codec, because the comparison is decoded versus source.
+The SP3(b) control-number files are still the V1 and V1F encodes. An extra looped file for V2 is made as well.
+libx264 is GPL. Whether that is commercial-safe for this use is INFERENCE for Grok². It is not settled.
+These synthetic files do not close roadmap done-checklist item 25 or the Phase 4 PowerDirector gate.
+D8 (real versus synthetic source footage) is still open. Wil decides. This spike uses synthetic frames only.
+
+diagnostic diag_V1_line1px.png
+diagnostic diag_V1_circle.png
+diagnostic diag_V1_near_green.png
+diagnostic diag_V1F_line1px.png
+diagnostic diag_V1F_circle.png
+diagnostic diag_V1F_near_green.png
+diagnostic diag_V2_line1px.png
+diagnostic diag_V2_circle.png
+diagnostic diag_V2_near_green.png
+diagnostic diag_V3_line1px.png
+diagnostic diag_V3_circle.png
+diagnostic diag_V3_near_green.png
+diagnostic diag_V4_line1px.png
+diagnostic diag_V4_circle.png
+diagnostic diag_V4_near_green.png
+diagnostic diag_V5_line1px.png
+diagnostic diag_V5_circle.png
+diagnostic diag_V5_near_green.png
+diagnostics: 18 images
+loop AIND-VID-1204_SP3b_green_V1.mp4: ffmpeg -y -f concat -safe 0 -i /workspace/spikes/sp3a-green/work/concat/AIND-VID-1204_SP3b_green_V1.txt -c copy -movflags +faststart -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/handoff/AIND-VID-1204_SP3b_green_V1.mp4
+AIND-VID-1204_SP3b_green_V1.mp4: 270 frames, 9.009 s, yuv420p tv PASS
+loop AIND-VID-1204_SP3b_green_V1F.mp4: ffmpeg -y -f concat -safe 0 -i /workspace/spikes/sp3a-green/work/concat/AIND-VID-1204_SP3b_green_V1F.txt -c copy -movflags +faststart -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/handoff/AIND-VID-1204_SP3b_green_V1F.mp4
+AIND-VID-1204_SP3b_green_V1F.mp4: 270 frames, 9.009 s, yuv420p tv PASS
+loop AIND-VID-1204_SP3b_green_V2.mp4: ffmpeg -y -f concat -safe 0 -i /workspace/spikes/sp3a-green/work/concat/AIND-VID-1204_SP3b_green_V2.txt -c copy -movflags +faststart -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/handoff/AIND-VID-1204_SP3b_green_V2.mp4
+AIND-VID-1204_SP3b_green_V2.mp4: 270 frames, 9.009 s, yuv420p tv PASS
+matte V1 encode: ffmpeg -y -framerate 30000/1001 -start_number 0 -i /workspace/spikes/sp3a-green/work/matte_frames/%05d.png -vf scale=out_color_matrix=bt709:out_range=tv,format=yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv -c:v libx264 -preset medium -crf 18 -an -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/work/mp4/matte_V1.mp4
+loop AIND-VID-1204_SP3b_matte_V1.mp4: ffmpeg -y -f concat -safe 0 -i /workspace/spikes/sp3a-green/work/concat/AIND-VID-1204_SP3b_matte_V1.txt -c copy -movflags +faststart -metadata comment=SP3a_6a4f23c_2026-12-04T20:46:26Z /workspace/spikes/sp3a-green/handoff/AIND-VID-1204_SP3b_matte_V1.mp4
+AIND-VID-1204_SP3b_matte_V1.mp4: 270 frames, 9.009 s, yuv420p tv PASS
+yuv matte_V1.mp4 frame 45: ffmpeg -y -i /workspace/spikes/sp3a-green/work/mp4/matte_V1.mp4 -vf select=eq(n\,45) -frames:v 1 -f rawvideo -pix_fmt yuv420p /workspace/spikes/sp3a-green/work/matte_V1_frame45.yuv
+SP3(b) files: AIND-VID-1204_SP3b_green_V1.mp4, AIND-VID-1204_SP3b_green_V1F.mp4, AIND-VID-1204_SP3b_green_V2.mp4, AIND-VID-1204_SP3b_matte_V1.mp4, AIND-IMG-1204_SP3b_background.png
+disk spike bytes 348781506
+disk work bytes 82677698
+324706467	/workspace/spikes/sp3a-green
+82677698	/workspace/spikes/sp3a-green/work
+artifacts copied to /opt/cursor/artifacts/sp3a
+SP3a run finished.

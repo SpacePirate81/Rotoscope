@@ -1,0 +1,4 @@
+# SP3a packet tools only. No other dependencies.
+numpy==2.5.5
+pillow==13.0.0
+scipy==1.18.1

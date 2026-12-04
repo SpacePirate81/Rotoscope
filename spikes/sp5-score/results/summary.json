@@ -1,0 +1,285 @@
+{
+  "clip": "S5-SYN",
+  "version_stamp": "SP5_8cfa6fe_2026-12-04T21:06:13Z",
+  "proposed_thresholds": {
+    "auc_min": 0.95,
+    "dip_frames": 3,
+    "status": "PROPOSED. Grok\u00b2 has not accepted or changed this number."
+  },
+  "seconds_per_frame_mean": 2.362532589483345,
+  "seconds_per_frame_mean_after_first": 2.3721680321882976,
+  "gates": {
+    "1_read_every_frame": "PASS. Both tracks have a finite score on all 240 frames.",
+    "2_reader_changes_nothing": "PASS. Binarized masks match and the logit difference is within 1e-6.",
+    "3_separates_hidden": "PASS. AUC 1.0000 is at or above 0.95. PROPOSED. Grok\u00b2 has not accepted or changed this number.",
+    "4_dips_line_up": "PASS. Each hide is within 3 frames. PROPOSED. Grok\u00b2 has not accepted or changed this number.",
+    "5_no_false_dips": "PASS. Track B stays above 0 on every frame.",
+    "6_wil_truth_check": "not applicable for S5-SYN. Wil's truth check is the T3 contact sheet. T3 was not run in this hand-off."
+  },
+  "edge_certainty": "INFERENCE: every fully hidden frame has an empty binarized mask, so the edge band is empty and edge certainty is null there. It cannot be compared with the visible frames on this clip. Whether it stays in roadmap 7.2 is not decided here.",
+  "fallback_note": "area_change AUC uses only frames where the previous mask was non-empty, so on this clip it is the two frames that go from a mask to empty. iou_prev of two empty masks is defined as 1, and the hidden frames are empty after the first one, so a high IoU there is the empty-mask case. These are measurements, not a decision to keep or drop a signal.",
+  "tracks": {
+    "1": {
+      "frames_read": 240,
+      "frames_missing": [],
+      "frames_nan": [],
+      "auc": {
+        "object_score": 1.0,
+        "area_change": 1.0,
+        "iou_prev": 0.16955081001472755,
+        "edge_certainty": null
+      },
+      "object_score_by_label": {
+        "hidden": {
+          "count": 28,
+          "mean": -6.3647184031350275,
+          "min": -7.796158313751221,
+          "max": -3.9015965461730957
+        },
+        "visible": {
+          "count": 195,
+          "mean": 4.673021376744295,
+          "min": 0.2878172993659973,
+          "max": 20.263967514038086
+        },
+        "partial": {
+          "count": 17,
+          "mean": 3.2333609847461475,
+          "min": 0.38515353202819824,
+          "max": 7.473086357116699
+        }
+      },
+      "area_change_by_label": {
+        "hidden": {
+          "count": 2,
+          "mean": -1.0,
+          "min": -1.0,
+          "max": -1.0
+        },
+        "visible": {
+          "count": 194,
+          "mean": 0.0019229144393844955,
+          "min": -0.03364949559272045,
+          "max": 0.15587308903741262
+        },
+        "partial": {
+          "count": 15,
+          "mean": 0.5154430119080456,
+          "min": -0.684884336923892,
+          "max": 6.134703196347032
+        }
+      },
+      "iou_prev_by_label": {
+        "hidden": {
+          "count": 28,
+          "mean": 0.9285714285714286,
+          "min": 0.0,
+          "max": 1.0
+        },
+        "visible": {
+          "count": 194,
+          "mean": 0.9405664318365892,
+          "min": 0.3731088166678216,
+          "max": 1.0
+        },
+        "partial": {
+          "count": 17,
+          "mean": 0.47238042901503713,
+          "min": 0.0,
+          "max": 0.9188404745492146
+        }
+      },
+      "edge_certainty_by_label": {
+        "hidden": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        "visible": {
+          "count": 195,
+          "mean": 0.8079406563851323,
+          "min": 0.5256819115053439,
+          "max": 0.8945190918181131
+        },
+        "partial": {
+          "count": 17,
+          "mean": 0.8747219862252572,
+          "min": 0.7910336334291188,
+          "max": 0.9510347834505766
+        }
+      },
+      "candidates": {
+        "object_score": {
+          "threshold": -1.8068896234035492,
+          "youden_j": 1.0,
+          "hidden_recall": 1.0,
+          "visible_recall": 1.0,
+          "rule": "predict hidden when the signal is below the threshold",
+          "status": "candidate"
+        },
+        "area_change": {
+          "threshold": -0.5168247477963602,
+          "youden_j": 1.0,
+          "hidden_recall": 1.0,
+          "visible_recall": 1.0,
+          "rule": "predict hidden when the signal is below the threshold",
+          "status": "candidate"
+        },
+        "iou_prev": {
+          "threshold": 0.1865544083339108,
+          "youden_j": 0.0714285714285714,
+          "hidden_recall": 0.07142857142857142,
+          "visible_recall": 1.0,
+          "rule": "predict hidden when the signal is below the threshold",
+          "status": "candidate"
+        },
+        "edge_certainty": null
+      },
+      "hidden_intervals": [
+        {
+          "hidden_start": 86,
+          "hidden_end": 105,
+          "first_frame_below_0": 86,
+          "first_frame_back_at_or_above_0": 106,
+          "first_fully_visible_after": 111,
+          "lag_frames": 0,
+          "return_lag_frames": -5,
+          "verdict": "PASS",
+          "threshold_status": "PROPOSED. Grok\u00b2 has not accepted or changed this number."
+        },
+        {
+          "hidden_start": 148,
+          "hidden_end": 155,
+          "first_frame_below_0": 148,
+          "first_frame_back_at_or_above_0": 156,
+          "first_fully_visible_after": 160,
+          "lag_frames": 0,
+          "return_lag_frames": -4,
+          "verdict": "PASS",
+          "threshold_status": "PROPOSED. Grok\u00b2 has not accepted or changed this number."
+        }
+      ],
+      "gates": {
+        "3_separates_hidden": "PASS. AUC 1.0000 is at or above 0.95. PROPOSED. Grok\u00b2 has not accepted or changed this number.",
+        "4_dips_line_up": "PASS. Each hide is within 3 frames. PROPOSED. Grok\u00b2 has not accepted or changed this number."
+      },
+      "hidden_mean": -6.3647184031350275,
+      "visible_mean": 4.673021376744295
+    },
+    "2": {
+      "frames_read": 240,
+      "frames_missing": [],
+      "frames_nan": [],
+      "auc": {
+        "object_score": null,
+        "area_change": null,
+        "iou_prev": null,
+        "edge_certainty": null
+      },
+      "object_score_by_label": {
+        "hidden": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        "visible": {
+          "count": 240,
+          "mean": 9.274758811791738,
+          "min": 8.567255973815918,
+          "max": 22.22130012512207
+        },
+        "partial": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "area_change_by_label": {
+        "hidden": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        "visible": {
+          "count": 239,
+          "mean": -9.120558555557252e-06,
+          "min": -0.00793425899688297,
+          "max": 0.009111127053590644
+        },
+        "partial": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "iou_prev_by_label": {
+        "hidden": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        "visible": {
+          "count": 239,
+          "mean": 0.9923786564336772,
+          "min": 0.971612812784748,
+          "max": 1.0
+        },
+        "partial": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "edge_certainty_by_label": {
+        "hidden": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        },
+        "visible": {
+          "count": 240,
+          "mean": 0.9168701352094683,
+          "min": 0.8174474835555477,
+          "max": 0.9435266950548116
+        },
+        "partial": {
+          "count": 0,
+          "mean": null,
+          "min": null,
+          "max": null
+        }
+      },
+      "candidates": {
+        "object_score": null,
+        "area_change": null,
+        "iou_prev": null,
+        "edge_certainty": null
+      },
+      "frames_not_above_0": [],
+      "gates": {
+        "5_no_false_dips": "PASS. Track B stays above 0 on every frame."
+      },
+      "hidden_mean": null,
+      "visible_mean": 9.274758811791738
+    }
+  },
+  "reader_changes_nothing": {
+    "clip": "S5-SYN",
+    "differing_pixels": 0,
+    "png_differing_pixels": 0,
+    "max_logit_difference": 0.0,
+    "frames_compared": 240,
+    "tracks_compared": 2,
+    "score_reader_imported": false,
+    "note": "differing_pixels counts binarized logit mismatches against the saved logits and against the saved mask PNGs. The twin process does not import score_reader."
+  },
+  "t3": "not started. This hand-off is S5-SYN only."
+}

@@ -1,0 +1,181 @@
+pixel-equality summary: PASS (180 frame-checks, 0 failed frames)
+frame 0 hard: PASS opaque_diff=0 green_diff=0
+frame 0 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 1 hard: PASS opaque_diff=0 green_diff=0
+frame 1 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 2 hard: PASS opaque_diff=0 green_diff=0
+frame 2 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 3 hard: PASS opaque_diff=0 green_diff=0
+frame 3 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 4 hard: PASS opaque_diff=0 green_diff=0
+frame 4 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 5 hard: PASS opaque_diff=0 green_diff=0
+frame 5 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 6 hard: PASS opaque_diff=0 green_diff=0
+frame 6 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 7 hard: PASS opaque_diff=0 green_diff=0
+frame 7 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 8 hard: PASS opaque_diff=0 green_diff=0
+frame 8 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 9 hard: PASS opaque_diff=0 green_diff=0
+frame 9 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 10 hard: PASS opaque_diff=0 green_diff=0
+frame 10 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 11 hard: PASS opaque_diff=0 green_diff=0
+frame 11 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 12 hard: PASS opaque_diff=0 green_diff=0
+frame 12 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 13 hard: PASS opaque_diff=0 green_diff=0
+frame 13 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 14 hard: PASS opaque_diff=0 green_diff=0
+frame 14 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 15 hard: PASS opaque_diff=0 green_diff=0
+frame 15 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 16 hard: PASS opaque_diff=0 green_diff=0
+frame 16 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 17 hard: PASS opaque_diff=0 green_diff=0
+frame 17 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 18 hard: PASS opaque_diff=0 green_diff=0
+frame 18 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 19 hard: PASS opaque_diff=0 green_diff=0
+frame 19 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 20 hard: PASS opaque_diff=0 green_diff=0
+frame 20 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 21 hard: PASS opaque_diff=0 green_diff=0
+frame 21 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 22 hard: PASS opaque_diff=0 green_diff=0
+frame 22 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 23 hard: PASS opaque_diff=0 green_diff=0
+frame 23 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 24 hard: PASS opaque_diff=0 green_diff=0
+frame 24 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 25 hard: PASS opaque_diff=0 green_diff=0
+frame 25 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 26 hard: PASS opaque_diff=0 green_diff=0
+frame 26 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 27 hard: PASS opaque_diff=0 green_diff=0
+frame 27 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 28 hard: PASS opaque_diff=0 green_diff=0
+frame 28 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 29 hard: PASS opaque_diff=0 green_diff=0
+frame 29 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 30 hard: PASS opaque_diff=0 green_diff=0
+frame 30 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 31 hard: PASS opaque_diff=0 green_diff=0
+frame 31 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 32 hard: PASS opaque_diff=0 green_diff=0
+frame 32 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 33 hard: PASS opaque_diff=0 green_diff=0
+frame 33 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 34 hard: PASS opaque_diff=0 green_diff=0
+frame 34 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 35 hard: PASS opaque_diff=0 green_diff=0
+frame 35 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 36 hard: PASS opaque_diff=0 green_diff=0
+frame 36 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 37 hard: PASS opaque_diff=0 green_diff=0
+frame 37 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 38 hard: PASS opaque_diff=0 green_diff=0
+frame 38 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 39 hard: PASS opaque_diff=0 green_diff=0
+frame 39 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 40 hard: PASS opaque_diff=0 green_diff=0
+frame 40 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 41 hard: PASS opaque_diff=0 green_diff=0
+frame 41 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 42 hard: PASS opaque_diff=0 green_diff=0
+frame 42 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 43 hard: PASS opaque_diff=0 green_diff=0
+frame 43 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 44 hard: PASS opaque_diff=0 green_diff=0
+frame 44 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 45 hard: PASS opaque_diff=0 green_diff=0
+frame 45 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 46 hard: PASS opaque_diff=0 green_diff=0
+frame 46 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 47 hard: PASS opaque_diff=0 green_diff=0
+frame 47 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 48 hard: PASS opaque_diff=0 green_diff=0
+frame 48 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 49 hard: PASS opaque_diff=0 green_diff=0
+frame 49 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 50 hard: PASS opaque_diff=0 green_diff=0
+frame 50 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 51 hard: PASS opaque_diff=0 green_diff=0
+frame 51 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 52 hard: PASS opaque_diff=0 green_diff=0
+frame 52 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 53 hard: PASS opaque_diff=0 green_diff=0
+frame 53 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 54 hard: PASS opaque_diff=0 green_diff=0
+frame 54 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 55 hard: PASS opaque_diff=0 green_diff=0
+frame 55 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 56 hard: PASS opaque_diff=0 green_diff=0
+frame 56 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 57 hard: PASS opaque_diff=0 green_diff=0
+frame 57 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 58 hard: PASS opaque_diff=0 green_diff=0
+frame 58 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 59 hard: PASS opaque_diff=0 green_diff=0
+frame 59 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 60 hard: PASS opaque_diff=0 green_diff=0
+frame 60 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 61 hard: PASS opaque_diff=0 green_diff=0
+frame 61 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 62 hard: PASS opaque_diff=0 green_diff=0
+frame 62 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 63 hard: PASS opaque_diff=0 green_diff=0
+frame 63 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 64 hard: PASS opaque_diff=0 green_diff=0
+frame 64 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 65 hard: PASS opaque_diff=0 green_diff=0
+frame 65 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 66 hard: PASS opaque_diff=0 green_diff=0
+frame 66 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 67 hard: PASS opaque_diff=0 green_diff=0
+frame 67 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 68 hard: PASS opaque_diff=0 green_diff=0
+frame 68 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 69 hard: PASS opaque_diff=0 green_diff=0
+frame 69 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 70 hard: PASS opaque_diff=0 green_diff=0
+frame 70 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 71 hard: PASS opaque_diff=0 green_diff=0
+frame 71 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 72 hard: PASS opaque_diff=0 green_diff=0
+frame 72 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 73 hard: PASS opaque_diff=0 green_diff=0
+frame 73 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 74 hard: PASS opaque_diff=0 green_diff=0
+frame 74 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 75 hard: PASS opaque_diff=0 green_diff=0
+frame 75 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 76 hard: PASS opaque_diff=0 green_diff=0
+frame 76 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 77 hard: PASS opaque_diff=0 green_diff=0
+frame 77 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 78 hard: PASS opaque_diff=0 green_diff=0
+frame 78 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 79 hard: PASS opaque_diff=0 green_diff=0
+frame 79 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 80 hard: PASS opaque_diff=0 green_diff=0
+frame 80 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 81 hard: PASS opaque_diff=0 green_diff=0
+frame 81 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 82 hard: PASS opaque_diff=0 green_diff=0
+frame 82 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 83 hard: PASS opaque_diff=0 green_diff=0
+frame 83 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 84 hard: PASS opaque_diff=0 green_diff=0
+frame 84 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 85 hard: PASS opaque_diff=0 green_diff=0
+frame 85 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 86 hard: PASS opaque_diff=0 green_diff=0
+frame 86 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 87 hard: PASS opaque_diff=0 green_diff=0
+frame 87 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 88 hard: PASS opaque_diff=0 green_diff=0
+frame 88 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0
+frame 89 hard: PASS opaque_diff=0 green_diff=0
+frame 89 feather: PASS opaque_diff=0 green_diff=0 deep_not_255=0

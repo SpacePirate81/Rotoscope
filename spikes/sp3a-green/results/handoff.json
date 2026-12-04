@@ -1,0 +1,345 @@
+{
+  "files": {
+    "AIND-VID-1204_SP3b_green_V1.mp4": {
+      "bytes": 339523,
+      "sha256": "4e31ca412e9d1bef30c03a0828fa244238c9313ac220d91ccc040d089bfeca89"
+    },
+    "AIND-VID-1204_SP3b_green_V1F.mp4": {
+      "bytes": 242788,
+      "sha256": "d0a9c02809cb5f13b79c8332220a76124626adf3e71996c068940963a977c39b"
+    },
+    "AIND-VID-1204_SP3b_green_V2.mp4": {
+      "bytes": 529165,
+      "sha256": "a24b50d481bd5737f87b091ee33e3abe653820e271a6388056939c35ac09470f"
+    },
+    "AIND-VID-1204_SP3b_matte_V1.mp4": {
+      "bytes": 113668,
+      "sha256": "6d7b07e87868245ebe297d6030bd69f37efc9a89009797ba6a6e5fb471115b4c"
+    },
+    "AIND-IMG-1204_SP3b_background.png": {
+      "bytes": 8725,
+      "sha256": "1698e9ab5a4a090b1fca1e4708828d2616c3d6974559bf39650f7e82bcb1e13e"
+    }
+  },
+  "probes": {
+    "AIND-VID-1204_SP3b_green_V1.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "avg_frame_rate": "30000/1001",
+          "nb_read_frames": "270"
+        }
+      ],
+      "format": {
+        "duration": "9.009000",
+        "size": "339523",
+        "bit_rate": "301496",
+        "tags": {
+          "comment": "SP3a_6a4f23c_2026-12-04T20:46:26Z"
+        }
+      }
+    },
+    "AIND-VID-1204_SP3b_green_V1F.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "avg_frame_rate": "30000/1001",
+          "nb_read_frames": "270"
+        }
+      ],
+      "format": {
+        "duration": "9.009000",
+        "size": "242788",
+        "bit_rate": "215595",
+        "tags": {
+          "comment": "SP3a_6a4f23c_2026-12-04T20:46:26Z"
+        }
+      }
+    },
+    "AIND-VID-1204_SP3b_green_V2.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "avg_frame_rate": "30000/1001",
+          "nb_read_frames": "270"
+        }
+      ],
+      "format": {
+        "duration": "9.009000",
+        "size": "529165",
+        "bit_rate": "469898",
+        "tags": {
+          "comment": "SP3a_6a4f23c_2026-12-04T20:46:26Z"
+        }
+      }
+    },
+    "AIND-VID-1204_SP3b_matte_V1.mp4": {
+      "programs": [],
+      "streams": [
+        {
+          "codec_name": "h264",
+          "width": 1920,
+          "height": 1080,
+          "pix_fmt": "yuv420p",
+          "color_range": "tv",
+          "color_space": "bt709",
+          "color_transfer": "bt709",
+          "color_primaries": "bt709",
+          "avg_frame_rate": "30000/1001",
+          "nb_read_frames": "270"
+        }
+      ],
+      "format": {
+        "duration": "9.009000",
+        "size": "113668",
+        "bit_rate": "100937",
+        "tags": {
+          "comment": "SP3a_6a4f23c_2026-12-04T20:46:26Z"
+        }
+      }
+    }
+  },
+  "matte_yuv_frame45": {
+    "frame": 45,
+    "y_histogram": [
+      {
+        "value": 1,
+        "count": 1
+      },
+      {
+        "value": 8,
+        "count": 3
+      },
+      {
+        "value": 9,
+        "count": 7
+      },
+      {
+        "value": 10,
+        "count": 12
+      },
+      {
+        "value": 11,
+        "count": 33
+      },
+      {
+        "value": 12,
+        "count": 39
+      },
+      {
+        "value": 13,
+        "count": 73
+      },
+      {
+        "value": 14,
+        "count": 173
+      },
+      {
+        "value": 15,
+        "count": 1044
+      },
+      {
+        "value": 16,
+        "count": 1864038
+      },
+      {
+        "value": 17,
+        "count": 1597
+      },
+      {
+        "value": 18,
+        "count": 405
+      },
+      {
+        "value": 19,
+        "count": 119
+      },
+      {
+        "value": 20,
+        "count": 72
+      },
+      {
+        "value": 21,
+        "count": 42
+      },
+      {
+        "value": 22,
+        "count": 21
+      },
+      {
+        "value": 23,
+        "count": 12
+      },
+      {
+        "value": 24,
+        "count": 6
+      },
+      {
+        "value": 25,
+        "count": 3
+      },
+      {
+        "value": 27,
+        "count": 2
+      },
+      {
+        "value": 28,
+        "count": 3
+      },
+      {
+        "value": 221,
+        "count": 1
+      },
+      {
+        "value": 224,
+        "count": 3
+      },
+      {
+        "value": 226,
+        "count": 2
+      },
+      {
+        "value": 227,
+        "count": 7
+      },
+      {
+        "value": 228,
+        "count": 7
+      },
+      {
+        "value": 229,
+        "count": 26
+      },
+      {
+        "value": 230,
+        "count": 32
+      },
+      {
+        "value": 231,
+        "count": 65
+      },
+      {
+        "value": 232,
+        "count": 137
+      },
+      {
+        "value": 233,
+        "count": 595
+      },
+      {
+        "value": 234,
+        "count": 1313
+      },
+      {
+        "value": 235,
+        "count": 202860
+      },
+      {
+        "value": 236,
+        "count": 399
+      },
+      {
+        "value": 237,
+        "count": 204
+      },
+      {
+        "value": 238,
+        "count": 114
+      },
+      {
+        "value": 239,
+        "count": 60
+      },
+      {
+        "value": 240,
+        "count": 37
+      },
+      {
+        "value": 241,
+        "count": 18
+      },
+      {
+        "value": 242,
+        "count": 10
+      },
+      {
+        "value": 243,
+        "count": 2
+      },
+      {
+        "value": 245,
+        "count": 3
+      }
+    ],
+    "y_min": 1,
+    "y_max": 245,
+    "pct_y_16": 89.89380787037037,
+    "pct_y_235": 9.78298611111111,
+    "pct_y_other": 0.32320601851851855,
+    "u_min": 128,
+    "u_max": 128,
+    "v_min": 128,
+    "v_max": 128
+  },
+  "matte_encode_command": [
+    "ffmpeg",
+    "-y",
+    "-framerate",
+    "30000/1001",
+    "-start_number",
+    "0",
+    "-i",
+    "/workspace/spikes/sp3a-green/work/matte_frames/%05d.png",
+    "-vf",
+    "scale=out_color_matrix=bt709:out_range=tv,format=yuv420p",
+    "-colorspace",
+    "bt709",
+    "-color_primaries",
+    "bt709",
+    "-color_trc",
+    "bt709",
+    "-color_range",
+    "tv",
+    "-c:v",
+    "libx264",
+    "-preset",
+    "medium",
+    "-crf",
+    "18",
+    "-an",
+    "-metadata",
+    "comment=SP3a_6a4f23c_2026-12-04T20:46:26Z",
+    "/workspace/spikes/sp3a-green/work/mp4/matte_V1.mp4"
+  ],
+  "navy_rgb": [
+    0,
+    0,
+    128
+  ],
+  "loops": 3,
+  "stamp": "6a4f23c_2026-12-04T20:46:26Z"
+}

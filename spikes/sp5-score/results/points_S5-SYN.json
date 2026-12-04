@@ -1,0 +1,49 @@
+{
+  "clip": "S5-SYN",
+  "frame": 0,
+  "convention": "pixel-center. An integer is the center of that source pixel, which is the convention the SP5 packet attributes to SP6. SP6 was not run.",
+  "tracks": {
+    "1": {
+      "points": [
+        [
+          119,
+          260
+        ],
+        [
+          92,
+          271
+        ],
+        [
+          141,
+          244
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1
+      ]
+    },
+    "2": {
+      "points": [
+        [
+          1075,
+          560
+        ],
+        [
+          1046,
+          571
+        ],
+        [
+          1097,
+          544
+        ]
+      ],
+      "labels": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

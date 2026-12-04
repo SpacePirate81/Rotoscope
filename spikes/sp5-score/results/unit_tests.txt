@@ -1,0 +1,21 @@
+test_missing_frame_is_none (test_score_reader.ScoreReaderTest.test_missing_frame_is_none) ... ok
+test_missing_key_names_the_key_and_the_commit (test_score_reader.ScoreReaderTest.test_missing_key_names_the_key_and_the_commit) ... ok
+test_missing_output_bucket_names_the_key (test_score_reader.ScoreReaderTest.test_missing_output_bucket_names_the_key) ... ok
+test_more_than_one_value_names_the_shape (test_score_reader.ScoreReaderTest.test_more_than_one_value_names_the_shape) ... ok
+test_prefers_conditioning_output (test_score_reader.ScoreReaderTest.test_prefers_conditioning_output) ... ok
+test_reads_conditioning_frame (test_score_reader.ScoreReaderTest.test_reads_conditioning_frame) ... ok
+test_reads_non_conditioning_frame (test_score_reader.ScoreReaderTest.test_reads_non_conditioning_frame) ... ok
+test_two_tracks_map_obj_idx_to_obj_id (test_score_reader.ScoreReaderTest.test_two_tracks_map_obj_idx_to_obj_id) ... ok
+test_edge_certainty_is_near_one_when_the_logit_is_sure (test_frame_metrics.FrameMetricsTest.test_edge_certainty_is_near_one_when_the_logit_is_sure) ... ok
+test_empty_mask (test_frame_metrics.FrameMetricsTest.test_empty_mask) ... ok
+test_known_area_iou_and_centroid (test_frame_metrics.FrameMetricsTest.test_known_area_iou_and_centroid) ... ok
+test_one_empty_mask_has_zero_iou (test_frame_metrics.FrameMetricsTest.test_one_empty_mask_has_zero_iou) ... ok
+test_control_track_is_never_covered (test_synthetic.SyntheticTest.test_control_track_is_never_covered) ... ok
+test_hidden_means_zero_visible_pixels (test_synthetic.SyntheticTest.test_hidden_means_zero_visible_pixels) ... ok
+test_length_and_two_hidden_intervals (test_synthetic.SyntheticTest.test_length_and_two_hidden_intervals) ... ok
+test_points_sit_on_visible_object_pixels (test_synthetic.SyntheticTest.test_points_sit_on_visible_object_pixels) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 1.303s
+
+OK
