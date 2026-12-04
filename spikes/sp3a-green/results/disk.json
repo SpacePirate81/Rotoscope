@@ -1,0 +1,10 @@
+{
+  "packet_estimate": "about 4 GB (ESTIMATE)",
+  "work_bytes": 82677698,
+  "work_mb": 82.677698,
+  "venv_bytes": 239000671,
+  "results_bytes": 1711457,
+  "handoff_bytes": 1235280,
+  "spike_du_sb_bytes": 324856245,
+  "note": "work/ is the PNG frames, the six encodes, the decoded frames, and the matte frames. du -sb is the on-disk apparent size. A plain walk of file sizes is higher for the virtualenv because stat follows a few symlinks. The packet figure of about 4 GB is an ESTIMATE of photographic PNGs. These synthetic frames compress."
+}

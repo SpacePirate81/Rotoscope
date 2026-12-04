@@ -1,0 +1,25 @@
+INFERENCE (not a decision; Grok² and Wil accept or change this):
+
+What the numbers say:
+- The rim tint on yuv420p is the 1 px band. For V1, red d_in=1 mean delta G_excess is 69.9 and the 95th percentile is 149. White is 49.9 / 107.5. Near-green is 36.4 / 79.5. At d_in=2 those 95th percentiles fall to 22.5, 15.5, and 9.5.
+- V1, V2, and V3 are the same on that rim. CRF 12 (V2) and weaker deblocking (V3) do not move the d_in=1 95th percentile off 149 for red. A mechanical tie-break on interior PSNR picks V2 by about 0.005 dB (44.704 versus 44.699). That is not a real difference.
+- V5 (full range) does not fix the rim (red d_in=1 95th percentile 152). Interior PSNR is higher, 47.4 dB against about 44.7 dB for the tv-range 4:2:0 variants.
+- V4 (yuv444p) removes the green addition. Its d_in=1 95th percentiles are about -0.5 for white and red and -1.0 for near-green, so the rim is not greener than the source. Interior PSNR is 52.0 dB. PowerDirector support for High 4:4:4 is UNCONFIRMED. This is a measurement, not a proposal to ship 4:4:4.
+- Background pixels at least 8 px outside the subject stay near pure green. Mean Euclidean distance from (0, 255, 0) is about 1.0 on every variant.
+- V1F is worse at the rim because the feather already mixes green into the edge before the codec. Its red d_in=1 95th percentile is 182.5, and the d_in=2 band stays high (95.5).
+
+Practical proposal, still INFERENCE:
+- For a file aimed at the widest compatibility, use V1: yuv420p, tv range, CRF 18, preset medium, bt709 stated explicitly. V2 is included as an extra looped file so Wil can look, not because it measures better.
+- The 1 px band is the candidate for an edge shrink of at least 1 px. Whether PowerDirector can key that band cleanly is Wil's check. It is not settled. An edge shrink would change only the matte.
+- Do not treat a d_in=1 95th percentile of 151 as a useful pass bar. Every 4:2:0 variant would pass it, including a bad rim. On this synthetic clip the useful 4:2:0 bars are the ones the encodes actually meet away from that first pixel:
+  - background (d_out >= 8): mean distance from (0, 255, 0) <= 1.50
+  - interior (d_in >= 8): PSNR >= 43.7 dB
+  - d_in = 2, each of white, red, and near-green: delta G_excess 95th percentile <= 25
+- A tight d_in=1 bar belongs with a 4:4:4 export or with a later edge-shrink test. V4 measured about 0 there. That is not a decision to use 4:4:4.
+
+The SP3(b) control-number files are the V1 and V1F encodes, plus the matte and the navy plate. The extra file is AIND-VID-1204_SP3b_green_V2.mp4.
+
+libx264 is GPL. Whether that is commercial-safe for this use is INFERENCE for Grok². It is not settled.
+These synthetic files do not close roadmap done-checklist item 25 or the Phase 4 PowerDirector gate.
+D8 (real versus synthetic source footage) is still open. Wil decides. This spike uses synthetic frames only.
+Real footage may differ from this clip. The tolerance numbers are from this synthetic run only.

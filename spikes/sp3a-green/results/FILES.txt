@@ -1,0 +1,114 @@
+{
+  "code": [
+    "common.py",
+    "composite.py",
+    "diagnostics.py",
+    "encode.py",
+    "handoff.py",
+    "make_source.py",
+    "measure.py",
+    "run_sp3a.py",
+    "scene.py",
+    "test_sp3a.py",
+    "README.md",
+    "requirements.txt",
+    ".gitignore"
+  ],
+  "results": [
+    "results/RECOMMENDATION.txt",
+    "results/chosen.txt",
+    "results/commands.json",
+    "results/diagnostics.json",
+    "results/diagnostics/diag_V1F_circle.png",
+    "results/diagnostics/diag_V1F_line1px.png",
+    "results/diagnostics/diag_V1F_near_green.png",
+    "results/diagnostics/diag_V1_circle.png",
+    "results/diagnostics/diag_V1_line1px.png",
+    "results/diagnostics/diag_V1_near_green.png",
+    "results/diagnostics/diag_V2_circle.png",
+    "results/diagnostics/diag_V2_line1px.png",
+    "results/diagnostics/diag_V2_near_green.png",
+    "results/diagnostics/diag_V3_circle.png",
+    "results/diagnostics/diag_V3_line1px.png",
+    "results/diagnostics/diag_V3_near_green.png",
+    "results/diagnostics/diag_V4_circle.png",
+    "results/diagnostics/diag_V4_line1px.png",
+    "results/diagnostics/diag_V4_near_green.png",
+    "results/diagnostics/diag_V5_circle.png",
+    "results/diagnostics/diag_V5_line1px.png",
+    "results/diagnostics/diag_V5_near_green.png",
+    "results/disk.json",
+    "results/frame_counts.json",
+    "results/handoff.json",
+    "results/headline.md",
+    "results/measurements.json",
+    "results/pixel_equality.json",
+    "results/pixel_equality.txt",
+    "results/results.csv",
+    "results/run.txt",
+    "results/stamp.json",
+    "results/versions.json"
+  ],
+  "handoff": [
+    "handoff/AIND-IMG-1204_SP3b_background.png",
+    "handoff/AIND-VID-1204_SP3b_green_V1.mp4",
+    "handoff/AIND-VID-1204_SP3b_green_V1F.mp4",
+    "handoff/AIND-VID-1204_SP3b_green_V2.mp4",
+    "handoff/AIND-VID-1204_SP3b_matte_V1.mp4",
+    "handoff/README.txt"
+  ],
+  "work_counts": {
+    "color_id": {
+      "files": 90,
+      "bytes": 1184075
+    },
+    "composite_feather": {
+      "files": 90,
+      "bytes": 5483914
+    },
+    "composite_hard": {
+      "files": 90,
+      "bytes": 3223515
+    },
+    "concat": {
+      "files": 4,
+      "bytes": 645
+    },
+    "decoded": {
+      "files": 540,
+      "bytes": 21139565
+    },
+    "line_center": {
+      "files": 90,
+      "bytes": 884650
+    },
+    "line_width": {
+      "files": 90,
+      "bytes": 885335
+    },
+    "mask_feather": {
+      "files": 90,
+      "bytes": 1775535
+    },
+    "mask_hard": {
+      "files": 90,
+      "bytes": 1177670
+    },
+    "matte_frames": {
+      "files": 90,
+      "bytes": 2831446
+    },
+    "mp4": {
+      "files": 7,
+      "bytes": 704232
+    },
+    "source": {
+      "files": 90,
+      "bytes": 39411738
+    },
+    "text": {
+      "files": 90,
+      "bytes": 864978
+    }
+  }
+}

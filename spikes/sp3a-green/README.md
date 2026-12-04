@@ -83,3 +83,15 @@ Wil's SP3(b) check, on the S25 and the laptop, in PowerDirector, in motion, is s
 These synthetic files do not close roadmap done-checklist item 25 or the Phase 4 PowerDirector gate.
 
 There is no service worker and no deployed page. The preview-link check is not applicable. Spend is not applicable, $0.
+
+## This run
+
+Code commit `6a4f23c`. First commit on the branch `307dd6d`. Stamp `SP3a_6a4f23c_2026-12-04T20:46:26Z`.
+
+Pixel-equality summary: PASS (180 frame-checks, 0 failed frames). Decoded frame counts: V1, V1F, V2, V3, V4, and V5 are 90 each.
+
+The headline table is `results/headline.md`. Short version: yuv420p tints the 1 px rim (red d_in=1 95th percentile about 149) and yuv444p does not (about -0.5). CRF and deblock do not move it. The reading is in `results/RECOMMENDATION.txt` and is INFERENCE.
+
+Disk: the packet's about 4 GB is an ESTIMATE. The PNG frames, encodes, and decoded frames in `work/` are 82,677,698 bytes (82.68 MB). The virtualenv is 239,000,671 bytes. `du -sb` of the spike folder is 324,856,245 bytes.
+
+Tools: Python 3.12.3, NumPy 2.5.5, Pillow 13.0.0, SciPy 1.18.1, ffmpeg 6.1.1-3ubuntu5 with `--enable-gpl` and `--enable-libx264`. The Debian package is libx264-164 `2:0.164.3108+git31e19f9-1`. ffmpeg -version does not print a separate libx264 version line.

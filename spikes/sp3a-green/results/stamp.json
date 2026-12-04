@@ -1,0 +1,10 @@
+{
+  "git": "6a4f23c",
+  "full": "6a4f23cc743a25aa2cff3c3adf5f024927d144e9",
+  "time": "2026-12-04T20:46:26Z",
+  "first_commit": {
+    "full": "307dd6dfe3ef15d6b6cc1dab7855b0b2c77c3f67",
+    "short": "307dd6d",
+    "subject": "Add the Phase 0 AGENTS.md bootstrap and Grok Build checklist."
+  }
+}
